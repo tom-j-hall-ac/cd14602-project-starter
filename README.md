@@ -31,7 +31,7 @@ A command-line tool for efficient learning through interactive flashcard quizzin
   - Design patterns: Strategy (quiz modes), Factory (mode creation)
 
 ## Architecture
-The design for this project can be seen in this file project/starter/ARCHITECTURE.md. It contains a description and diagrams that document the design of the Flashcard Quizzer Application.
+The design for this project can be seen in [ARCHITECTURE.md](ARCHITECTURE.md). It contains a description and diagrams that document the design of the Flashcard Quizzer Application.
 
 ## Getting Started
 

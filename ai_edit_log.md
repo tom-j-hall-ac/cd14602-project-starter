@@ -301,12 +301,27 @@ As you work through the project, consider these questions:
 
 At the end of your project, fill out these statistics:
 
-- **Total AI interactions:** ___
-- **Lines of AI-generated code used:** ___
-- **Lines of AI-generated code modified:** ___
-- **Most helpful AI interaction:** ___
-- **Most challenging AI interaction:** ___
-- **Biggest lesson learned:** ___
+- **Total AI interactions:** 19 documented interactions (spanning setup, architecture, design, implementation, testing, security, quality gates, and documentation)
+  
+- **Lines of AI-generated code used:** ~1,850 lines total
+  - Core modules: models.py (~86), config.py (~141), presentation.py (~96), loader.py (~124), main.py (~155)
+  - Quiz infrastructure: quiz/base.py (~33), quiz/factory.py (~99), quiz/acronym_mode.py (~117)
+  - Quiz modes: sequential_mode, definition_mode, random_mode, random_drill, adaptive_mode (~500 lines combined)
+  - Test suites: 160+ tests across 6 test files (~800 lines)
+  - Utilities: file_handler with strip_ansi_codes (~150 lines)
+  
+- **Lines of AI-generated code modified:** ~220 lines
+  - Security hardening: strip_ansi_codes utility function, ANSI sanitization in presentation layer
+  - Type hint additions: Optional[] on 6 quiz modes, main.py, config.py
+  - Exception handling: Specific exception types with Unix-conventional exit codes
+  - Formatting: 18+ files reformatted to match Black's 88-character standard
+  - Configuration: .flake8 config file for tool synchronization
+  
+- **Most helpful AI interaction:** Turn 8 - Pattern-Enhanced Option 1 (Architecture Design) — incorporated Strategy and Factory patterns into stdlib-only approach, validating that design patterns matter more than framework choice and establishing the direction for all subsequent work
+  
+- **Most challenging AI interaction:** Turn 18 - Black Formatting Fix and Tool Synchronization — required understanding that Black's 88-character default is the community standard (not flake8's 79-character), creating proper .flake8 configuration, and resolving tool compatibility issues
+  
+- **Biggest lesson learned:** Team preferences (explicit code over implicit, config-driven over decorator-based, design patterns over frameworks) must guide architecture decisions; AI recommendations are significantly improved when context about team values is provided explicitly. Design patterns applied to minimal dependencies outperform framework-heavy approaches for small internal tools.
 
 ---
 

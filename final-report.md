@@ -27,6 +27,9 @@ I built a modular Python CLI application using:
 - **Security**: Input validation, ANSI escape sequence sanitization, specific exception handling
 - **Code Quality**: Full type hints, PEP 8 compliance, Black formatting, flake8 linting, mypy type checking
 
+## Architecture
+The design for this project can be seen in this file [ARCHITECTURE.md](ARCHITECTURE.md).. It contains a description and diagrams that document the design of the Flashcard Quizzer Application.
+
 ### Final Features
 
 - ✅ Load flashcards from JSON files in both array and object formats
